@@ -63,6 +63,8 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "postcss": "^8.5.28"
+    "postcss": "^8.5.28",
+    "effect": "^3.22.5",
+    "deepmerge-ts": "^8.0.3"
   }
 }
